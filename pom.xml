@@ -1,8 +1,8 @@
 
+<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
-         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
 
@@ -17,7 +17,7 @@
 
         <sonar.projectKey>Devopscie21</sonar.projectKey>
         <sonar.projectName>Devopscie21</sonar.projectName>
-        <sonar.host.url>http://localhost:9000</sonar.host.url>
+        <sonar.host.url>http://host.docker.internal:9000</sonar.host.url>
     </properties>
 
     <dependencies>
@@ -31,7 +31,6 @@
 
     <build>
         <plugins>
-
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -49,7 +48,6 @@
                 <artifactId>sonar-maven-plugin</artifactId>
                 <version>5.8.0.7211</version>
             </plugin>
-
         </plugins>
     </build>
 
